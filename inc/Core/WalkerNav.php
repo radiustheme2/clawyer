@@ -12,6 +12,8 @@ class WalkerNav extends Walker_Nav_Menu {
 	}
 
 	public function start_el( &$output, $item, $depth = 0, $args = array(), $id = 0 ) {
+		$args = is_array( $args ) ? (object) $args : $args;
+
 		$indent = ( $depth ) ? str_repeat( "\t", $depth ) : '';
 
 		$li_attributes = '';

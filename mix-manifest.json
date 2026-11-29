@@ -1,7 +1,12 @@
 {
+    "/mix.js.map": "/mix.js.map",
     "/build/temp/style.css": "/build/temp/style.css",
+    "/build/temp/style.css.map": "/build/temp/style.css.map",
     "/build/temp/rtl.css": "/build/temp/rtl.css",
+    "/build/temp/rtl.css.map": "/build/temp/rtl.css.map",
     "/assets/css/admin.css": "/assets/css/admin.css",
+    "/assets/css/admin.css.map": "/assets/css/admin.css.map",
     "/assets/css/style.css": "/assets/css/style.css",
+    "/assets/css/style.css.map": "/assets/css/style.css.map",
     "/assets/css-rtl/style.css": "/assets/css-rtl/style.css"
 }

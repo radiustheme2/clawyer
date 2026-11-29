@@ -223,13 +223,12 @@ global $listing;
                                     </li>
 								<?php } ?>
 
-								<?php
-                                    if ( $instance['rtcl_show_review'] ) :
-                                        Listing_Functions::get_listing_reviews( $listing );
-                                    endif;
-								?>
-
 							</ul>
+							<?php
+							if ( $instance['rtcl_show_review'] ) :
+								Listing_Functions::get_listing_reviews( $listing );
+							endif;
+							?>
 						</div>
 						<?php endif; ?>
                         <?php if ( $instance['rtcl_show_price'] ){ ?>

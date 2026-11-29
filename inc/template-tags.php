@@ -164,7 +164,7 @@ if ( ! function_exists( 'clawyer_menu_icons_group' ) ) {
 
 				<?php if ( $args['search'] ) : ?>
 					<li class="clawyer-search-popup">
-						<a class="menu-search-bar clawyer-search-trigger" href="#">
+						<a class="menu-search-bar clawyer-search-trigger" href="#" aria-label="Search button">
 							<?php echo clawyer_get_svg( 'search' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 						</a>
 						<?php get_search_form(); ?>
@@ -173,7 +173,7 @@ if ( ! function_exists( 'clawyer_menu_icons_group' ) ) {
 
 				<?php if ( $args['login'] ) : ?>
 					<li class="clawyer-user-login">
-						<a href="<?php echo esc_url( $login_url ) ?>">
+						<a href="<?php echo esc_url( $login_url ) ?>" aria-label="User login">
 							<?php if (!empty($args['login_icon'])){ ?>
                                 <i class="<?php echo esc_attr( $args['login_icon']); ?>"></i>
 							<?php } else { ?>
@@ -188,7 +188,7 @@ if ( ! function_exists( 'clawyer_menu_icons_group' ) ) {
 
 				<?php if ( $has_button ) : ?>
 					<li class="clawyer-get-started-btn">
-						<a class="button-style-2" href="<?php echo esc_url( $button_url ) ?>">
+						<a class="button-style-2" href="<?php echo esc_url( $button_url ) ?>" aria-label="Listing form">
 							<span class="btn-label">
 								<?php echo esc_html( $args['button_label'] ); ?>
 							</span>
@@ -218,7 +218,7 @@ if ( ! function_exists( 'clawyer_hamburger_icon' ) ) {
 	function clawyer_hamburger_icon($class) {
 		?>
 		<li class="<?php echo esc_attr($class); ?>-hamburger">
-			<a class="menu-bar trigger-off-canvas" href="#">
+			<a class="menu-bar trigger-off-canvas" href="#" aria-label="Clawyer Hamburger">
 				<svg class="ham_burger" viewBox="0 0 100 100"
 					 width="180">
 					<path class="line top"
@@ -662,7 +662,7 @@ if ( ! function_exists( 'clawyer_site_logo' ) ) {
 		<?php if ( $with_h1 ) : ?>
 			<h1 class="site-title">
 		<?php endif; ?>
-		<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"
+		<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home" aria-label="<?php echo esc_attr( $site_title ) ?>"
 		   class="<?php echo esc_attr( $has_mobile_logo ) ?>">
 			<?php
 			if ( ! empty( $logo_main || $logo_second || $mobile_logo ) ) {
@@ -743,7 +743,7 @@ if ( ! function_exists( 'clawyer_offcanvas_logo' ) ) {
 
 		ob_start();
 		?>
-        <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
+        <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home" aria-label="clawyer">
 			<?php
 			if ( ! empty( $site_logo ) ) {
 				echo wp_get_attachment_image(

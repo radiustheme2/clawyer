@@ -54,3 +54,13 @@
     color: $white_color;
   }
 }
+
+.rtrs-review-form .rtrs-rating-category .rtrs-rating-container {
+    &>input+label {
+        width: 26px;
+        margin-right: 6px;
+        &:last-of-type {
+            margin-right: 6px;
+        }
+    }
+}

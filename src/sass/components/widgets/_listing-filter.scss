@@ -71,8 +71,7 @@
 	}
 
 	.rtcl-ajax-filter-item .rtcl-filter-title-wrap .rtcl-icon {
-		font-size: 16px;
-		color: $white_color;
+
 		&.rtcl-reset {
 			font-size: 13px;
 		}
@@ -110,8 +109,14 @@
 }
 
 .rtcl-ajax-filter-item .rtcl-filter-title-wrap .rtcl-icon {
-	font-size: 22px;
-	color: $white_color;
+    font-size: 16px;
+    height: 22px;
+    width: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: $white_color;
 	background-color: $primary_color;
 }
 
@@ -331,10 +336,8 @@
 				padding: 0;
 				color: #222222;
 				.rtcl-icon {
-					border: none;
-					border-radius: 0;
-					color: $title_color;
-					background-color: transparent;
+					font-size: 16px;
+					color: $white_color;
 				}
 				// CL marks its reset icon color !important
 				.rtcl-reset {
